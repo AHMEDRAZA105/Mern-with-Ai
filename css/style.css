@@ -8,7 +8,7 @@ body{
 *{
     /*background-color: rgb(0, 255, 0);*/
    font-family: "Yusei Magic", sans-serif;
-}
+/*}
 #heading_1{
     color: rgb(37, 185, 170);
     background-color: rgb(226, 224, 201);
@@ -29,8 +29,43 @@ body{
     font-size: 30px;
     letter-spacing: 5px;
     word-spacing: 10px;
+}*/
+/*Border canbe detted dashed solid*/
+.box-1{
+    /*border: 2px dotted red;*/
+    border-top: 2px dashed red;
+    border-bottom: 2px solid red;
+    border-left: 2px dotted red;
+    border-right: 2px solid red;
+    margin: 20px;
+    padding: 30px;
+
 }
-/*total number of factorial are factorial of 2555(255!).
+.box-2{
+    border: 2px solid blue;
+    border-top: 2px solid blue;
+    background-color: rgb(0, 255, 255);
+    margin:40px;
+    padding: 50px;
+}   
+.box-3{
+    
+    background-color: rgba(255, 255, 0, 0.532);
+   
+}
+.box-3 .g{
+    border: 2px solid rgb(111, 10, 10);
+ padding: 20px;
+ margin-bottom: 100px;
+}
+.box-3 .t{ 
+    border: 2px solid rgb(10, 111, 20);
+   margin-bottom: 30px;
+}
+.box-3 .o{
+    border: 2px solid rgb(30, 50, 60);
+}   
+/*total number offactorial are factorial of 2555(255!).
 every color is made up of red,green and blue (rgb).
 red(0-255),green(0-255),blue(0-255).
 0 means pure red,greenblue and 255 means pure white.

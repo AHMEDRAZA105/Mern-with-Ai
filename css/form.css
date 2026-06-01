@@ -1,0 +1,33 @@
+input{
+    background-color: rgb(112, 249, 226);
+    padding: 10px;
+    /*Apply margin in clock wise*/
+   /* margin: 10px 0px 10px 0px;*/
+    /*First apply on to and bottom. Second on left and right
+    */
+     margin:10px 20px;
+     border-radius: 50px 50px 20px 50px;
+     border: none;
+
+}
+fieldset{
+    
+     
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.btn{
+    padding: 10px;
+margin-left: 50px;
+border: none;
+background-color: lightblue;
+border-radius: 20px;
+cursor: pointer;        
+color: rgb(21, 160, 184);
+}
+.btn:hover{
+    background-color: rgb(10, 9, 78);
+    color: rgb(174, 10, 16);
+}
