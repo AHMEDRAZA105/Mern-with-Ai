@@ -1,0 +1,40 @@
+/*universal selecter is * ,it apply changes to all elements
+body can also apply change on all elements in body.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Faster+One&family=Noto+Sans+Nabataean&family=Yusei+Magic&display=swap');
+body{
+   /* background-color: rgb(255, 0, 0);*/
+}
+*{
+    /*background-color: rgb(0, 255, 0);*/
+   font-family: "Yusei Magic", sans-serif;
+}
+#heading_1{
+    color: rgb(37, 185, 170);
+    background-color: rgb(226, 224, 201);
+    font-size: 50px;
+    font-weight: 80;;
+    
+
+}
+#heading_2{
+    color:pink;
+    background-color: rgb(57, 239, 57);
+    font-size:20px;
+  font-weight: 400;
+}
+.para{
+    color:lawngreen;
+    background-color: #b00fcc;
+    font-size: 30px;
+    letter-spacing: 5px;
+    word-spacing: 10px;
+}
+/*total number of factorial are factorial of 2555(255!).
+every color is made up of red,green and blue (rgb).
+red(0-255),green(0-255),blue(0-255).
+0 means pure red,greenblue and 255 means pure white.
+hex codes are 0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f.
+f is white and 0 is black.
+hex code are combination of 3 and 6 digits and alphabets.
+*/
